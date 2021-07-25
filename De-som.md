@@ -1,3 +1,8 @@
-| Kompas koers | |
-| Miswijzing |  |
-| Ware koers | |
+zeevaartkunde
+
+```
+  kompaskoers
+  miswijzing   +
+  ---------------
+  ware koers
+```
