@@ -1,3 +1,3 @@
-Kompas koers
-Miswijzing
-Ware koers
+| Kompas koers | |
+| Miswijzing |  |
+| Ware koers | |
